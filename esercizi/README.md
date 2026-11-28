@@ -44,6 +44,20 @@ Per allenarti sostituisci `esempio.cpp` con `esercizio.cpp` e poi cambia il nome
 
 Leggi il primo messaggio del compilatore e correggilo prima degli altri. Gli avvisi spesso segnalano errori: non ignorarli. Se i dati non rispettano la consegna, le soluzioni terminano con codice 1; i messaggi di errore possono variare e non fanno parte dell'output atteso.
 
+### Troubleshooting: "multiple definition of `main`"
+
+If you open the exercises in an IDE and build several files together, or run a command such as `g++ *.cpp`, the build fails with a linker error like this (the temporary file names will differ):
+
+```text
+/usr/bin/ld: /tmp/ccF25N2s.o: in function `main':
+esempio.cpp:(.text+0x0): multiple definition of `main'; /tmp/ccJ6HZrd.o:esempio.cpp:(.text+0x0): first defined here
+collect2: error: ld returned 1 exit status
+```
+
+A C++ program can have only one `main()`, and every example, exercise and solution in this course has its own. The compiler accepts each file on its own, but when the linker combines them into one program it finds several `main` functions and stops. Because the examples share file names such as `esempio.cpp`, the message may not even tell you which two files clash.
+
+To fix it, build one file at a time with the commands in [Compilazione ed esecuzione](#compilazione-ed-esecuzione) (Linux/macOS or PowerShell). In an IDE, keep one source file per project, or exclude the other files from the build.
+
 ## Piccole sfide dopo gli esercizi
 
 - Rettangolo: calcola anche il costo di una recinzione dato il prezzo al metro.
