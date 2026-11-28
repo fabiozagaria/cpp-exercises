@@ -1,18 +1,18 @@
-# Esercizi di C++17 per principianti
+# C++17 Exercises for Beginners
 
-Otto moduli in italiano per imparare C++17 con teoria breve, programmi da compilare ed esercizi con soluzione. Il percorso parte da variabili e input/output e arriva a funzioni, vettori, stringhe, struct e classi.
+Eight modules teach C++17 through short lessons, runnable examples, exercises, and solutions. The course materials are in Italian and cover variables, input and output, conditions, loops, functions, vectors, strings, structs, and classes.
 
-[Apri il percorso completo](esercizi/README.md) · [Inizia dal primo modulo](esercizi/01_variabili_input_output/teoria.md)
+[Study guide](esercizi/README.md) · [Start with the first module](esercizi/01_variabili_input_output/teoria.md) · [First contribution](https://github.com/fabiozagaria/cpp-exercises/issues/1)
 
-## Prova il primo esempio
+## Run the first example
 
-Dalla radice del repository, con GCC o Clang e un terminale Linux/macOS:
+From the repository root on Linux or macOS with GCC installed:
 
 ```sh
 g++ -std=c++17 -Wall -Wextra -Wpedantic esercizi/01_variabili_input_output/esempio.cpp -o /tmp/cpp-esempio
 /tmp/cpp-esempio
 ```
 
-La [guida di studio](esercizi/README.md#compilazione-ed-esecuzione) contiene anche i comandi per PowerShell. Ogni file ha il proprio `main` e va compilato singolarmente. Leggi la teoria, prova l'esempio e svolgi l'esercizio prima di aprire la soluzione.
+The example prints `25`. The [study guide](esercizi/README.md#compilazione-ed-esecuzione) includes PowerShell commands. Each source file has its own `main()` and should be compiled separately. Read the lesson, run the example, and try the exercise before looking at the solution.
 
-Se conosci già le basi, continua con [Piccola biblioteca](https://github.com/fabiozagaria/cpp-memoria) per fare pratica con riferimenti, puntatori e durata degli oggetti.
+Once you know the basics, try the [C++ memory tutorial](https://github.com/fabiozagaria/cpp-memoria) to learn about references, pointers, and object lifetimes.
